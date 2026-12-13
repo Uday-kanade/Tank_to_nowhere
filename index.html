@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>STRIKE ARMOR — 3D Low-Poly Battle Tank Combat</title>
+  <title>TANK TO NOWHERE — 3D Low-Poly Battle Tank Combat</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
 
@@ -1022,7 +1022,7 @@
 
   <!-- Start / Deploy Overlay -->
   <div id="start-overlay">
-    <div class="game-logo">STRIKE ARMOR</div>
+    <div class="game-logo">TANK TO NOWHERE</div>
     <div class="game-tagline">3D Low-Poly Arcade Armored Warfare</div>
     <button class="primary-cta" id="deploy-btn">CLICK TO DEPLOY</button>
     <div class="controls-hint">
@@ -1265,7 +1265,7 @@
     const state = {
       phase: 'start', // 'start' | 'playing' | 'garage' | 'gameover'
       score: 0,
-      best: parseInt(localStorage.getItem('strike_armor_best') || '0', 10),
+      best: parseInt(localStorage.getItem('tank_to_nowhere_best') || '0', 10),
       credits: 0,
       wave: 1,
       waveClearTimer: 0,
@@ -2100,7 +2100,7 @@
         state.credits += e.crVal;
         if (state.score > state.best) {
           state.best = state.score;
-          localStorage.setItem('strike_armor_best', String(state.best));
+          localStorage.setItem('tank_to_nowhere_best', String(state.best));
         }
         scene.remove(e.model.root);
         e.bracketEl.remove();
@@ -2132,7 +2132,7 @@
       player.hp = stats.maxHp;
       if (state.score > state.best) {
         state.best = state.score;
-        localStorage.setItem('strike_armor_best', String(state.best));
+        localStorage.setItem('tank_to_nowhere_best', String(state.best));
       }
 
       const canAfford = getNextAffordableUpgrade() !== null;

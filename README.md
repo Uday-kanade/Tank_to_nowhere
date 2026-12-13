@@ -1,4 +1,4 @@
-# 🛡️ Tank to Nowhere (`Tank_to_nowwhere`)
+# 🛡️ Tank to Nowhere
 
 ![Tank to Nowhere Gameplay](banner.png)
 
